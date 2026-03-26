@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <test  name="Test" enabled ="TRUE">
+    <classes>
+      <class name="com.TestNGIgnore.Test1"/>
+      <class name="com.TestNGIgnore.Test3"/>
+      <class name="com.TestNGIgnore.Test2"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

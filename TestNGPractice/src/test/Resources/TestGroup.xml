@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+ <groups>
+ 	<run>
+ 		<include name="smoke"/>
+ 	</run>
+ </groups>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.testng.groups.NewTest"/>
+      <class name="com.testng.groups.NewTest1"/>
+      <class name="com.testng.groups.NewTest2"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

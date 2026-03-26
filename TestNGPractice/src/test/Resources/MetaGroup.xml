@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <groups>
+  	<run>
+  		<include name="smoke"/>
+  		<include name="sanity"/>
+  		<include name="functional"/>
+  	</run>
+  </groups>
+  <test thread-count="5" name="Test">
+  <!--  <groups>
+  	<define name="dailyBuild">
+  		<include name="smoke"/>
+  		<include name="sanity"/>
+  		<include name="functional"/>
+  	</define>
+  	<run>
+  		<include name="dailyBuild"/>
+  	</run>
+  </groups>-->
+    <classes>
+      <class name="com.testng.groups.NewTest"/>
+      <class name="com.testng.groups.NewTest1"/>
+      <class name="com.testng.groups.NewTest2"/>
+    </classes>
+  </test> 
+</suite>

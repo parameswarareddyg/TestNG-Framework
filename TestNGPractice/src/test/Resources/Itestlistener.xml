@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+	 <listeners>
+	 	<listener class-name="com.testng.listeners.ITestListenersClass"/>
+	 </listeners>
+	  <test  name="Test">
+	  	<classes>
+	  		<class name="com.testng.listeners.TestClass1">
+		  		<methods>
+		  			<include name="testmethod1"/>
+		  			<include name="testmethod2"/>
+		  		</methods>
+	  		</class>
+	  	</classes>
+	  </test>
+	  <test name = "Test1">
+	  	<classes>
+	  		<class name="com.testng.listeners.TestClass1">
+	  			<methods>
+	  				<include name="testmethod3"/>
+	  				<include name="testmethod4"/>
+	  			</methods>
+	  		</class>
+	  	</classes>
+	  </test>
+</suite>

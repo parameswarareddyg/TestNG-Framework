@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+<!--  <test  name="OrangeHRMLogin">
+    <classes>
+      <class name="com.TestNGPractice.TestOrangeHRM">
+      	<methods>
+      		<include name ="testOpenWebSite"/>
+      		<include name ="testEnterLoginDetails"/>
+      		<include name ="testLoginButton"/>
+      		<include name ="testQuitDriver"/>
+      	</methods>
+      </class>
+    </classes>
+  </test> 
+  <test name="OrangeHRMMyInfo">
+	  <classes>
+	  	<class name="com.TestNGPractice.TestOrangeHRM">
+	  		<methods>
+	  			<include name ="testOpenWebSite"/>
+	      		<include name ="testEnterLoginDetails"/>
+	      		<include name ="testLoginButton"/>
+	      		<include name ="testMyInfo"/>
+	      		<include name ="testQuitDriver"/>
+	  		</methods>
+	  	</class>
+	  </classes>
+  </test>-->
+  <test name = "GoogleTest">
+  	<classes>
+  		<class name ="com.TestNGPractice.TestGoogle">
+  			<methods>
+				<include name="sendKeysInGoogle"/>
+	  			<include name="validateTitle"/>
+  			</methods>
+  		
+  		</class>
+  	</classes>
+  </test>
+</suite>

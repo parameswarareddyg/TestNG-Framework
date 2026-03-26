@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <test  name="Test1">
+    <parameter name="browserType" value="chrome"/>
+    <parameter name="author" value="John"/>
+    <classes>
+      <class name="com.testng.extentreport.TestClass">
+      	<methods>
+      		<include name="googleTest"/>
+      	</methods>
+      </class>
+    </classes>
+  </test> 
+   <test  name="Test2">
+   <parameter name="browserType" value="firefox"/>
+   <parameter name="author" value="Albert"/>
+    <classes>
+      <class name="com.testng.extentreport.TestClass">
+      	<methods>
+      		<include name="instagramLoginTest"/>
+      	</methods>
+      </class>
+    </classes>
+  </test> 
+  <test  name="Test3">
+    <parameter name="browserType" value="edge"/>
+    <parameter name="author" value="Einsten"/>
+    <classes>
+      <class name="com.testng.extentreport.TestClass">
+      	<methods>
+      		<include name="facebookTest"/>
+      	</methods>
+      </class>
+    </classes>
+  </test> 
+</suite>

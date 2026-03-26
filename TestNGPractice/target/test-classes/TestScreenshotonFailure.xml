@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite" parallel="tests" thread-count="3">
+<!--  <listeners>
+  	<listener class-name="com.testng.screenshotscapture.ITestListenerClass"/>
+  </listeners>-->
+  <test name="Test">
+    <classes>
+      <class name="com.testng.screenshotscapture.TestClass">
+      	<methods>
+      		<include name ="googleTest"/>
+      	</methods>
+      </class>
+    </classes>
+  </test> 
+  <test name="Test1">
+    <classes>
+      <class name="com.testng.screenshotscapture.TestClass">
+      	<methods>
+      		<include name ="instagramLoginTest"/>
+      	</methods>
+      </class>
+    </classes>
+  </test> 
+  <test name="Test2">
+    <classes>
+      <class name="com.testng.screenshotscapture.TestClass">
+      	<methods>
+      		<include name ="facebookTest"/>
+      	</methods>
+      </class>
+    </classes>
+  </test> 
+</suite>

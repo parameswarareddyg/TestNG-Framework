@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="9" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-15T18:43:06 IST" name="Suite" finished-at="2026-03-15T18:43:06 IST" duration-ms="118">
+    <groups>
+      <group name="windows.smoke">
+        <method signature="NewTest1.Test6()[pri:0, instance:com.testng.groups.NewTest1@58cbafc2]" name="Test6" class="com.testng.groups.NewTest1"/>
+      </group> <!-- windows.smoke -->
+      <group name="functional">
+        <method signature="NewTest1.Test4()[pri:0, instance:com.testng.groups.NewTest1@58cbafc2]" name="Test4" class="com.testng.groups.NewTest1"/>
+      </group> <!-- functional -->
+      <group name="ios.sanity">
+        <method signature="NewTest2.Test9()[pri:0, instance:com.testng.groups.NewTest2@2034b64c]" name="Test9" class="com.testng.groups.NewTest2"/>
+      </group> <!-- ios.sanity -->
+      <group name="smoke">
+        <method signature="NewTest.Test1()[pri:0, instance:com.testng.groups.NewTest@27406a17]" name="Test1" class="com.testng.groups.NewTest"/>
+      </group> <!-- smoke -->
+      <group name="ios.smoke">
+        <method signature="NewTest2.Test8()[pri:0, instance:com.testng.groups.NewTest2@2034b64c]" name="Test8" class="com.testng.groups.NewTest2"/>
+      </group> <!-- ios.smoke -->
+      <group name="windows.sanity">
+        <method signature="NewTest2.Test7()[pri:0, instance:com.testng.groups.NewTest2@2034b64c]" name="Test7" class="com.testng.groups.NewTest2"/>
+      </group> <!-- windows.sanity -->
+    </groups>
+    <test started-at="2026-03-15T18:43:06 IST" name="Test" finished-at="2026-03-15T18:43:06 IST" duration-ms="118">
+      <class name="com.testng.groups.NewTest1">
+        <test-method signature="Test4()[pri:0, instance:com.testng.groups.NewTest1@58cbafc2]" started-at="2026-03-15T18:43:06 IST" name="Test4" finished-at="2026-03-15T18:43:06 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test4 -->
+        <test-method signature="Test6()[pri:0, instance:com.testng.groups.NewTest1@58cbafc2]" started-at="2026-03-15T18:43:06 IST" name="Test6" finished-at="2026-03-15T18:43:06 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test6 -->
+      </class> <!-- com.testng.groups.NewTest1 -->
+      <class name="com.testng.groups.NewTest">
+        <test-method signature="Test1()[pri:0, instance:com.testng.groups.NewTest@27406a17]" started-at="2026-03-15T18:43:06 IST" name="Test1" finished-at="2026-03-15T18:43:06 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test1 -->
+        <test-method signature="Test3()[pri:0, instance:com.testng.groups.NewTest@27406a17]" started-at="2026-03-15T18:43:06 IST" name="Test3" finished-at="2026-03-15T18:43:06 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test3 -->
+      </class> <!-- com.testng.groups.NewTest -->
+      <class name="com.testng.groups.NewTest2">
+        <test-method signature="Test7()[pri:0, instance:com.testng.groups.NewTest2@2034b64c]" started-at="2026-03-15T18:43:06 IST" name="Test7" finished-at="2026-03-15T18:43:06 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test7 -->
+        <test-method signature="Test8()[pri:0, instance:com.testng.groups.NewTest2@2034b64c]" started-at="2026-03-15T18:43:06 IST" name="Test8" finished-at="2026-03-15T18:43:06 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test8 -->
+        <test-method signature="Test9()[pri:0, instance:com.testng.groups.NewTest2@2034b64c]" started-at="2026-03-15T18:43:06 IST" name="Test9" finished-at="2026-03-15T18:43:06 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test9 -->
+      </class> <!-- com.testng.groups.NewTest2 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

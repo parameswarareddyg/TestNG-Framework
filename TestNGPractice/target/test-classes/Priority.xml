@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <test  name="Test" enabled ="True">
+    <classes>
+      <class name="com.TestNGPractice.TestPriority">
+      	<methods>
+      		<include name="signUp"/>
+      		<include name="login"/>
+      		<include name="searchForTheFlight"/>
+      		<include name="bookFlight"/>
+      		<include name="saveTicket"/>
+      		<include name="logout"/>
+      	</methods>
+      </class>
+    </classes>
+  </test> 
+</suite> 

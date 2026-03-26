@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <parameter name ="url" value ="https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"/>
+  <parameter name="userName" value="Admin"/>
+  <parameter name="password" value="admin123"/>
+  <test name="Test1" enabled ="True">
+    <parameter name ="browserType" value ="firefox"/>
+    <classes>
+		<class name="com.TestNGPractice.TestParameters">
+			<methods>
+				<include name="testOpenWebSite"/>
+				<include name="testEnterLoginDetails"/>
+				<include name="testLoginButton"/>
+				<include name="testMyInfo"/>
+			</methods>
+		</class>
+    </classes>
+  </test>
+  <test name="Test2" enabled ="False">
+    <parameter name ="browserType" value ="chrome"/>
+    <classes>
+		<class name="com.TestNGPractice.TestParameters">
+			<methods>
+				<include name="testOpenWebSite"/>
+				<include name="testEnterLoginDetails"/>
+				<include name="testLoginButton"/>
+				<include name="testMyInfo"/>
+			</methods>
+		</class>
+    </classes>
+  </test>
+  <test name="Test3" enabled = "True">
+    <classes>
+		<class name="com.TestNGPractice.TestParameters">
+			<methods>
+				<include name="testOpenWebSite"/>
+				<include name="testEnterLoginDetails"/>
+				<include name="testLoginButton"/>
+				<include name="testMyInfo"/>
+				<include name="verifyMyInfo"/>
+			</methods>
+		</class>
+    </classes>
+  </test>
+
+</suite> 

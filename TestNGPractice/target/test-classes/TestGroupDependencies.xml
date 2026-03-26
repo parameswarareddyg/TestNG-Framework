@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <test  name="Test">
+  	<groups>
+  		<dependencies>
+  			<group name ="sanity" depends-on ="smoke"/>
+  			<group name = "regression" depends-on ="sanity"/>
+  		</dependencies>
+  	</groups>
+    <classes>
+      <class name="com.testng.dependency.TestGroupDependencies"/>
+    </classes>
+  </test>
+</suite>
